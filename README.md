@@ -1,0 +1,1 @@
+# enable-chat-switching-from-sidebar
